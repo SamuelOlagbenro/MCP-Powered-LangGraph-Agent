@@ -25,7 +25,7 @@
 Building Intelligent AI Agents with Model Context Protocol (MCP), LangGraph, and Python
 
 
-Overview
+## Overview
 
 This project explores how to build intelligent AI applications using the Model Context Protocol (MCP) and LangGraph.
 
